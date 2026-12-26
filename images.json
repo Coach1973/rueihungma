@@ -1,121 +1,107 @@
 [
-  {
-    "id": "hero",
-    "file": "images/hero.webp",
-    "section": "首屏",
-    "type": "real-photo",
-    "source": "TikTok @rueihungma 頭像"
-  },
-  {
-    "id": "real-career",
-    "file": "images/real-career.webp",
-    "section": "經歷",
-    "type": "real-photo",
-    "source": "TikTok @rueihungma 影片封面（西裝墨鏡肖像）"
-  },
-  {
-    "id": "real-brand",
-    "file": "images/real-brand.webp",
-    "section": "專長-品牌展店選址",
-    "type": "real-photo",
-    "source": "TikTok 城中商圈三角窗大樓影片畫面"
-  },
-  {
-    "id": "real-district",
-    "file": "images/real-district.webp",
-    "section": "專長-商圈判讀",
-    "type": "real-photo",
-    "source": "TikTok 汐止店面夜間招牌影片畫面"
-  },
-  {
-    "id": "real-lease",
-    "file": "images/real-lease.webp",
-    "section": "專長-店面租賃買賣",
-    "type": "real-photo",
-    "source": "TikTok 康寧街店面招租影片畫面"
-  },
-  {
-    "id": "real-hardcase",
-    "file": "images/real-hardcase.webp",
-    "section": "專長-難案接得住",
-    "type": "real-photo",
-    "source": "TikTok 公視劇組找店面影片封面"
-  },
-  {
-    "id": "real-flagship",
-    "file": "images/real-flagship.webp",
-    "section": "專長-醫美診所與旗艦店規劃",
-    "type": "real-photo",
-    "source": "TikTok 康寧街企業旗艦中心影片畫面"
-  },
-  {
-    "id": "real-secondlife",
-    "file": "images/real-secondlife.webp",
-    "section": "代表作-第二人生",
-    "type": "real-photo",
-    "source": "TikTok 咖啡廳舞台獻唱影片畫面"
-  },
-  {
-    "id": "real-sing2",
-    "file": "images/real-sing2.webp",
-    "section": "代表作-歡喜就好",
-    "type": "real-photo",
-    "source": "TikTok 現場帶動唱影片畫面"
-  },
-  {
-    "id": "real-lifestory",
-    "file": "images/real-lifestory.webp",
-    "section": "代表作-人生故事",
-    "type": "real-photo",
-    "source": "TikTok 出道演唱會花絮影片畫面"
-  },
-  {
-    "id": "real-building",
-    "file": "images/real-building.webp",
-    "section": "代表作-商圈物件實戰",
-    "type": "real-photo",
-    "source": "YouTube @rueihungma2298 物件影片畫面"
-  },
-  {
-    "id": "wall-cafe",
-    "file": "images/wall-cafe.webp",
-    "section": "照片牆",
-    "type": "real-photo",
-    "source": "TikTok 咖啡廳帶動跳舞影片畫面"
-  },
-  {
-    "id": "wall-duet",
-    "file": "images/wall-duet.webp",
-    "section": "照片牆",
-    "type": "real-photo",
-    "source": "TikTok 舞台合唱影片畫面"
-  },
-  {
-    "id": "wall-outdoor",
-    "file": "images/wall-outdoor.webp",
-    "section": "照片牆",
-    "type": "real-photo",
-    "source": "TikTok 戶外日常影片畫面"
-  },
-  {
-    "id": "wall-arms",
-    "file": "images/wall-arms.webp",
-    "section": "照片牆",
-    "type": "real-photo",
-    "source": "TikTok 拍片花絮影片畫面"
-  },
-  {
-    "id": "wall-pink",
-    "file": "images/wall-pink.webp",
-    "section": "照片牆",
-    "type": "real-photo",
-    "source": "TikTok 軋舞影片畫面"
-  },
-  {
-    "id": "wall-street",
-    "file": "images/wall-street.webp",
-    "section": "照片牆",
-    "type": "real-photo",
-    "source": "TikTok 街頭日常影片封面"
-  }
+ {
+  "id": "hero",
+  "file": "images/hero.webp",
+  "section": "首屏",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 頭像"
+ },
+ {
+  "id": "real-career",
+  "file": "images/real-career-1226.webp",
+  "section": "經歷",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 影片封面（2026-12-26 重抓）"
+ },
+ {
+  "id": "real-brand",
+  "file": "images/real-brand-1226.webp",
+  "section": "專長-品牌展店選址",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 影片封面（2026-12-26 重抓）"
+ },
+ {
+  "id": "real-district",
+  "file": "images/real-night.webp",
+  "section": "專長-商圈判讀",
+  "type": "real-photo",
+  "source": "上架時的原照片（2026-12-26 替補遺失檔）"
+ },
+ {
+  "id": "real-lease",
+  "file": "images/real-street.webp",
+  "section": "專長-店面租賃買賣",
+  "type": "real-photo",
+  "source": "上架時的原照片（2026-12-26 替補遺失檔）"
+ },
+ {
+  "id": "real-hardcase",
+  "file": "images/real-life.webp",
+  "section": "專長-難案接得住",
+  "type": "real-photo",
+  "source": "上架時的原照片（2026-12-26 替補遺失檔）"
+ },
+ {
+  "id": "real-flagship",
+  "file": "images/real-plaza.webp",
+  "section": "專長-醫美診所與旗艦店規劃",
+  "type": "real-photo",
+  "source": "上架時的原照片（2026-12-26 替補遺失檔）"
+ },
+ {
+  "id": "real-secondlife",
+  "file": "images/real-sing.webp",
+  "section": "代表作-第二人生",
+  "type": "real-photo",
+  "source": "上架時的原照片（2026-12-26 替補遺失檔）"
+ },
+ {
+  "id": "real-sing2",
+  "file": "images/real-sing2-1226.webp",
+  "section": "代表作-歡喜就好",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 影片封面（2026-12-26 重抓）"
+ },
+ {
+  "id": "real-lifestory",
+  "file": "images/real-lifestory-1226.webp",
+  "section": "代表作-人生故事",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 影片封面（2026-12-26 重抓）"
+ },
+ {
+  "id": "real-building",
+  "file": "images/real-building.webp",
+  "section": "代表作-商圈物件實戰",
+  "type": "real-photo",
+  "source": "YouTube @rueihungma2298 物件影片畫面"
+ },
+ {
+  "id": "wall-cafe",
+  "file": "images/wall-cafe-1226.webp",
+  "section": "照片牆",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 影片封面（2026-12-26 重抓）"
+ },
+ {
+  "id": "wall-duet",
+  "file": "images/wall-duet-1226.webp",
+  "section": "照片牆",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 影片封面（2026-12-26 重抓）"
+ },
+ {
+  "id": "wall-pink",
+  "file": "images/wall-pink-1226.webp",
+  "section": "照片牆",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 影片封面（2026-12-26 重抓）"
+ },
+ {
+  "id": "wall-street",
+  "file": "images/wall-street-1226.webp",
+  "section": "照片牆",
+  "type": "real-photo",
+  "source": "TikTok @rueihungma 影片封面（2026-12-26 重抓）"
+ }
 ]
